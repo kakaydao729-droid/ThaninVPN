@@ -1,0 +1,142 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vercel
+
+# ===== ThaninVPN GitHub Security Rules =====
+
+# Private VPN profiles and credentials
+data/
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Private backups and runtime data
+backups/
+logs/
+run/
+
+# Build artifacts and dependencies
+node_modules/
+dist/
+android/.gradle/
+android/**/build/
+*.apk
+*.aab
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment configuration
+.vercel/
+
+# OpenVPN 3 is maintained as a separate repository
+third_party/openvpn3/
+
+# ===== ThaninVPN GitHub Security Rules =====
+
+# Private VPN profiles and credentials
+data/
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Private backups and runtime data
+backups/
+logs/
+run/
+
+# Build artifacts and dependencies
+node_modules/
+dist/
+android/.gradle/
+android/**/build/
+*.apk
+*.aab
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment configuration
+.vercel/
+
+# OpenVPN 3 is maintained as a separate repository
+third_party/openvpn3/
+
+# ===== ThaninVPN GitHub Security Rules =====
+
+# Private VPN profiles and credentials
+data/
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Private backups and runtime data
+backups/
+logs/
+run/
+
+# Build artifacts and dependencies
+node_modules/
+dist/
+android/.gradle/
+android/**/build/
+*.apk
+*.aab
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment configuration
+.vercel/
+
+# OpenVPN 3 is maintained as a separate repository
+third_party/openvpn3/
+
+# Machine-specific Android SDK configuration
+local.properties
+**/local.properties
+
+# Nested backup directories and source snapshots
+**/backups/
+*.bak
+*.before-*
