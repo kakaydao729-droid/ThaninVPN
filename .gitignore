@@ -1,142 +1,75 @@
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+warnings.log
 
-node_modules
-dist
-dist-ssr
-*.local
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+_Debug/
+Compiled/
+AudioCache/
+*.exe
+*.apk
+*.aab
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
-.vercel
+_OpenInEditor.lock
+Game.agf.user
+*.crm.user
 
-# ===== ThaninVPN GitHub Security Rules =====
-
-# Private VPN profiles and credentials
-data/
-*.ovpn
-*.key
-*.pem
-*.p12
-*.pfx
-*.jks
-*.keystore
-
-# Private backups and runtime data
+# Temporary and backup files
+~aclzw.tmp
+game28.dta
+*.dmp
+Game.agf.bak
+backup_acsprset.spr
 backups/
-logs/
-run/
-
-# Build artifacts and dependencies
-node_modules/
-dist/
-android/.gradle/
-android/**/build/
-*.apk
-*.aab
-
-# Local configuration and secrets
-.env
-.env.*
-!.env.example
-
-# Deployment configuration
-.vercel/
-
-# OpenVPN 3 is maintained as a separate repository
-third_party/openvpn3/
-
-# ===== ThaninVPN GitHub Security Rules =====
-
-# Private VPN profiles and credentials
-data/
-*.ovpn
-*.key
-*.pem
-*.p12
-*.pfx
-*.jks
-*.keystore
-
-# Private backups and runtime data
-backups/
-logs/
-run/
-
-# Build artifacts and dependencies
-node_modules/
-dist/
-android/.gradle/
-android/**/build/
-*.apk
-*.aab
-
-# Local configuration and secrets
-.env
-.env.*
-!.env.example
-
-# Deployment configuration
-.vercel/
-
-# OpenVPN 3 is maintained as a separate repository
-third_party/openvpn3/
-
-# ===== ThaninVPN GitHub Security Rules =====
-
-# Private VPN profiles and credentials
-data/
-*.ovpn
-*.key
-*.pem
-*.p12
-*.pfx
-*.jks
-*.keystore
-
-# Private backups and runtime data
-backups/
-logs/
-run/
-
-# Build artifacts and dependencies
-node_modules/
-dist/
-android/.gradle/
-android/**/build/
-*.apk
-*.aab
-
-# Local configuration and secrets
-.env
-.env.*
-!.env.example
-
-# Deployment configuration
-.vercel/
-
-# OpenVPN 3 is maintained as a separate repository
-third_party/openvpn3/
-
-# Machine-specific Android SDK configuration
-local.properties
-**/local.properties
-
-# Nested backup directories and source snapshots
 **/backups/
 *.bak
 *.before-*
+run/
+
+# ThaninVPN private VPN profiles and credentials
+data/
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Android build and local SDK configuration
+android/.gradle/
+android/**/build/
+local.properties
+**/local.properties
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Deployment configuration
+.vercel/
+.vercel
+
+# OpenVPN 3 is maintained as a separate repository
+third_party/openvpn3/
